@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator dni do egzaminów</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Kalkulator<br />dni do egzaminów</h1>
+
+      <label for="wydarzenie">Wydarzenie:</label>
+      <select id="wydarzenie">
+          <option value="">wybierz z listy</option>
+      </select>
+
+      <label for="data">Wybierz datę:</label>
+      <div class="kalendarz">
+        <input type="date" id="data" />
+      </div>
+
+      <div class="buttons-container">
+        <button id="toggleKalendarz">Ukryj kalendarz</button>
+        <button id="oblicz">Dni od dziś</button>
+      </div>
+
+      <p id="wynik"></p>
+
+      <footer>© Me XXI c.</footer>
+    </div>
+
+    <script src="wydarzenia.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
